@@ -1,5 +1,7 @@
-# Ruth Ikegah
+# ECO-SYS CPU Performance Lab
 
-![ Ruth Ikegah ](https://github.com/Ruth-ikegah.png?size=200)
+**Domain:** Compute and acceleration
 
-GitHub profile: https://github.com/Ruth-ikegah
+**Project concept:** Explore workload placement, performance telemetry, capacity planning, and CPU/GPU resource orchestration.
+
+**Status:** Concept repository for the ECO-SYS ecosystem. This repository does not yet claim a production implementation.
