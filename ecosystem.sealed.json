@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-cpu-performance-lab",
+  "iv": "_58YLLSph4vXHP1o",
+  "authTag": "_khckjyxb65m3X8HxiGcaA",
+  "ciphertext": "L17yMFN54FHCBd-Toz77rpaRPg2fCi1VBRu76y8t8D_yRF6MFCTEG9h53zvTmOcGEVwxJVLGzHRv66j213quYg9yCqtg6xsGMNcULvW3grX1pAAO5JEWMKni-E4jZroieEtfPsUVlKfDFZo0zQpQUsXHqnw9Ga0Nztyop-rk6lEGmyQxnJkadH5ralpD6vOSyzLLcSaWhGjLw33GSHVHCI008bhASNK5wMDddZHRAisbKbP5K7eO7a-Jhz3EWwg6JdTaw_mM-uLg0yGsiw-MK1bviNM-b9PujJ1rCpyVCyySer1xeerMpurmMgnNUb6O5YVZ4_DK3vVomyUQuq5q9KraAT3JRvAdV3XiwonHMQV_2xhTS728xFuwsY6SP_n5XVKP5S4xq3V1FS7w5xBEAxNEddOFFnxEFes8iHxkgx0gFoEDDndy7gZk2MiWfvV9U94lv6BRkLcQj2njgCWp2DGxuicYD89E7cmel6EHnZe8GAHNu5O20g9ERo1nmZBuLVdCRkpX0GkN4V4Wm-ZukJqtk7MM7AX7SkpPlLVVG-HoUH8shNDYcMHKu-Zg99hlWZ2avJc5FoiDDj8VPm_7BnTaxnk9JbGk16fkmr5Hu_5rsW1Ey5MluZDKDQw9NjsH5gR79rPeB0280ndHo1jrdmU7Px7_mlccbGCp2dLCZy04Z3vZH-fgzf5LeNJLkOGp913eMUjK0nB3TO9Q7zp207GX1FUR-Y21j-I5oPEf1stCicktXwwjca4uPQ",
+  "encryptedAt": "2026-12-11T05:54:39.528Z"
+}
