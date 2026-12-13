@@ -440,13 +440,13 @@ NEXT to: Ghali and Noa
 <!-- Account verification: simoouahbiGHALINOA -->
 
 <!-- ECO-SYS PROFILE START -->
-## 🔬 🧪 🧩 💡 🧰 🥜 🦩 Cpu Performance Lab
+## 🔬 Cpu Performance Lab
 
-**About:** CPU Performance Lab is an ECO-SYS project concept for Compute and acceleration, documented in a dedicated repository.
+**About 🧪:** CPU Performance Lab is an ECO-SYS project concept for 🧩 Compute and acceleration, documented in a dedicated repository.
 
-🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-cpu-performance-lab/](https://simoouahbighalinoa.github.io/eco-cpu-performance-lab/)
+💡 **Website:** [https://simoouahbighalinoa.github.io/eco-cpu-performance-lab/](https://simoouahbighalinoa.github.io/eco-cpu-performance-lab/)
 
-💻 **Contribute:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🥜
 
-✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+🦩 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
 <!-- ECO-SYS PROFILE END -->
