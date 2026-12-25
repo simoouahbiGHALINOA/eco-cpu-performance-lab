@@ -1,5 +1,5 @@
 {
-  "name": "eco-cpu-performance-lab",
+  "name": "@eco/cpu-performance-lab",
   "private": true,
   "version": "1.0.0",
   "license": "MIT",
